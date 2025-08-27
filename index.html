@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="navigation-box-mobile">
+        <div class="navigation-logo">
+          <img src="img/logo.svg" alt="" />
+        </div>
+        <hr />
+        <div class="navigation-btn">
+          <div class="burger-btn">
+            <button class="burger-btn-style">
+              <img src="img/burger.svg" alt="" />
+            </button>
+          </div>
+          <div class="navigation-menu-search">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <g clip-path="url(#clip0_1_496)">
+                <path
+                  d="M13 19C8.58175 19 5.00003 15.4183 5.00003 11C5.00003 6.58172 8.58175 3 13 3C17.4183 3 21 6.58172 21 11C21 15.4183 17.4183 19 13 19Z"
+                  stroke="#4C5866"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M2.99998 20.9999L7.34998 16.6499"
+                  stroke="#4C5866"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </g>
+              <defs>
+                <clipPath id="clip0_1_496">
+                  <rect
+                    width="24"
+                    height="24"
+                    fill="white"
+                    transform="matrix(-1 0 0 1 24 0)"
+                  />
+                </clipPath>
+              </defs>
+            </svg>
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M15 3H19C19.5304 3 20.0391 3.21071 20.4142 3.58579C20.7893 3.96086 21 4.46957 21 5V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H15"
+                stroke="#4C5866"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M10 17L15 12L10 7"
+                stroke="#4C5866"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M15 12H3"
+                stroke="#4C5866"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="burger-menu">
+        <div class="burger-menu-logo">
+          <img src="img/logo.svg" alt="" />
+        </div>
+        <button class="burger-btn-style-del">
+          <img src="img/del.svg" alt="" />
+        </button>
+        <div class="burger-nav-box">
+          <a class="navigation-menu-button" href="">Продукция</a>
+          <a class="navigation-menu-button" href="">Материалы</a>
+          <a class="navigation-menu-button" href="">О нас</a>
+          <a class="navigation-menu-button" href="">Контакты</a>
+        </div>
+      </div>
+
+      <div class="navigation">
+        <div class="logo">
+          <img src="img/logo.svg" alt="" />
+        </div>
+        <div class="navigation-menu">
+          <a class="navigation-menu-button" href="">Продукция</a>
+          <a class="navigation-menu-button" href="">Материалы</a>
+          <a class="navigation-menu-button" href="">О нас</a>
+          <a class="navigation-menu-button" href="">Контакты</a>
+        </div>
+        <div class="navigation-menu-search">
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <g clip-path="url(#clip0_1_496)">
+              <path
+                d="M13 19C8.58175 19 5.00003 15.4183 5.00003 11C5.00003 6.58172 8.58175 3 13 3C17.4183 3 21 6.58172 21 11C21 15.4183 17.4183 19 13 19Z"
+                stroke="#4C5866"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M2.99998 20.9999L7.34998 16.6499"
+                stroke="#4C5866"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </g>
+            <defs>
+              <clipPath id="clip0_1_496">
+                <rect
+                  width="24"
+                  height="24"
+                  fill="white"
+                  transform="matrix(-1 0 0 1 24 0)"
+                />
+              </clipPath>
+            </defs>
+          </svg>
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M15 3H19C19.5304 3 20.0391 3.21071 20.4142 3.58579C20.7893 3.96086 21 4.46957 21 5V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H15"
+              stroke="#4C5866"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M10 17L15 12L10 7"
+              stroke="#4C5866"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M15 12H3"
+              stroke="#4C5866"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </div>
+      </div>
+      <hr />
+      <div class="navigation-tablet">
+        <div class="logo-search-tablet">
+          <img src="img/logo.svg" alt="" />
+          <div class="navigation-menu-search">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <g clip-path="url(#clip0_1_496)">
+                <path
+                  d="M13 19C8.58175 19 5.00003 15.4183 5.00003 11C5.00003 6.58172 8.58175 3 13 3C17.4183 3 21 6.58172 21 11C21 15.4183 17.4183 19 13 19Z"
+                  stroke="#4C5866"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M2.99998 20.9999L7.34998 16.6499"
+                  stroke="#4C5866"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </g>
+              <defs>
+                <clipPath id="clip0_1_496">
+                  <rect
+                    width="24"
+                    height="24"
+                    fill="white"
+                    transform="matrix(-1 0 0 1 24 0)"
+                  />
+                </clipPath>
+              </defs>
+            </svg>
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M15 3H19C19.5304 3 20.0391 3.21071 20.4142 3.58579C20.7893 3.96086 21 4.46957 21 5V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H15"
+                stroke="#4C5866"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M10 17L15 12L10 7"
+                stroke="#4C5866"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M15 12H3"
+                stroke="#4C5866"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+        </div>
+        <hr />
+        <div class="navigation-menu-tablet">
+          <a class="navigation-menu-button" href="">Продукция</a>
+          <a class="navigation-menu-button" href="">Материалы</a>
+          <a class="navigation-menu-button" href="">О нас</a>
+          <a class="navigation-menu-button" href="">Контакты</a>
+        </div>
+        <hr />
+      </div>
+    </header>
+    <main>
+      <div class="main-container">
+        <div class="main-info-container">
+          <h1 class="main-titel-text">Простые вещи. Из бумаги</h1>
+          <p class="main-paragraph-text">
+            Бума́га (предположительно от итал. bombagia, первоисточником же
+            считается иранский) — волокнистый материал с минеральными добавками.
+          </p>
+          <button class="button-main catalog-btn">Каталог</button>
+        </div>
+        <img class="main-img-setting" src="img/main-img.png" alt="" />
+      </div>
+    </main>
+    <section>
+      <div class="main-section">
+        <div class="main-info-top-box">
+          <div class="info-product-box">
+            <img class="img-main-list" src="img/card-one.png" alt="" />
+            <div class="info-product">
+              <span class="text-main-v">V.1</span>
+              <span class="text-main-info">Результат вашего обучения</span>
+            </div>
+          </div>
+          <div class="info-product-box">
+            <img class="img-main-list" src="img/card-two.png" alt="" />
+            <div class="info-product">
+              <span class="text-main-v">V.2</span>
+              <span class="text-main-info">Результат вашего обучения</span>
+            </div>
+          </div>
+          <div class="info-product-box">
+            <img class="img-main-list" src="img/card-tree.png" alt="" />
+            <div class="info-product">
+              <span class="text-main-v">V.3</span>
+              <span class="text-main-info">Результат вашего обучения</span>
+            </div>
+          </div>
+        </div>
+        <div class="main-front-info-box">
+          <img class="info-box-img" src="img/card-front.png" alt="" />
+          <div class="main-front-info">
+            <h3 class="text-main-style-h">Максимальная белизна</h3>
+            <div class="text-main-p">
+              <p class="text-main-style-p">
+                Для повышения белизны, гладкости и мягкости в состав бумажной
+                массы вводят белые минеральные вещества: мел, тальк, каолин и
+                др. Эта операция называется наполнением.
+              </p>
+              <p class="text-main-style-p">
+                Отлив бумажного листа осуществляют на бумагоделательной машине,
+                важнейшей частью которой является непрерывно движущаяся (как
+                транспортер) металлическая или капроновая сетка.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="product-menu">
+        <div class="main-product-box">
+          <div class="main-product-info">
+            <img src="img/card/pack.png" alt="" />
+            <span class="product-menu-text-name">Упаковка</span>
+            <span class="product-menu-text-sum">Тираж: от 50 штук</span>
+            <p class="product-menu-text-info">
+              Сделано из крафт-бумаги или плотного картона. Упаковки имеют
+              различные формы и расцветки, изготовим форму под заказ.
+            </p>
+            <div class="main-product-btn">
+              <a class="more-nifo-btn" href=""
+                >Подробнее
+                <svg
+                  width="21"
+                  height="15"
+                  viewBox="0 0 21 15"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20.7071 8.20711C21.0976 7.81658 21.0976 7.18342 20.7071 6.79289L14.3431 0.428932C13.9526 0.0384078 13.3195 0.0384078 12.9289 0.428932C12.5384 0.819457 12.5384 1.45262 12.9289 1.84315L18.5858 7.5L12.9289 13.1569C12.5384 13.5474 12.5384 14.1805 12.9289 14.5711C13.3195 14.9616 13.9526 14.9616 14.3431 14.5711L20.7071 8.20711ZM0 8.5H20V6.5H0V8.5Z"
+                    fill="#7875FE"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="main-product-info">
+            <img src="img/card/pacet.png" alt="" />
+            <span class="product-menu-text-name">Пакеты</span>
+            <span class="product-menu-text-sum">Тираж: от 200 штук</span>
+            <p class="product-menu-text-info">
+              С прямоугольным дном. От 10 см до 60 см по высоте. Материалы:
+              картон, крафт-бумага. Различные расцветки и дизайн.
+            </p>
+            <div class="main-product-btn">
+              <a class="more-nifo-btn" href=""
+                >Подробнее
+                <svg
+                  width="21"
+                  height="15"
+                  viewBox="0 0 21 15"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20.7071 8.20711C21.0976 7.81658 21.0976 7.18342 20.7071 6.79289L14.3431 0.428932C13.9526 0.0384078 13.3195 0.0384078 12.9289 0.428932C12.5384 0.819457 12.5384 1.45262 12.9289 1.84315L18.5858 7.5L12.9289 13.1569C12.5384 13.5474 12.5384 14.1805 12.9289 14.5711C13.3195 14.9616 13.9526 14.9616 14.3431 14.5711L20.7071 8.20711ZM0 8.5H20V6.5H0V8.5Z"
+                    fill="#7875FE"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="main-product-info">
+            <img src="img/card/case.png" alt="" />
+            <span class="product-menu-text-name">Кейсы</span>
+            <span class="product-menu-text-sum">Тираж: от 30 штук</span>
+            <p class="product-menu-text-info">
+              Подойдет для документов и других бумаг. Различные расцветки,
+              размеры и плотность. Материал: прессованная бумага.
+            </p>
+            <div class="main-product-btn">
+              <a class="more-nifo-btn" href=""
+                >Подробнее
+                <svg
+                  width="21"
+                  height="15"
+                  viewBox="0 0 21 15"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20.7071 8.20711C21.0976 7.81658 21.0976 7.18342 20.7071 6.79289L14.3431 0.428932C13.9526 0.0384078 13.3195 0.0384078 12.9289 0.428932C12.5384 0.819457 12.5384 1.45262 12.9289 1.84315L18.5858 7.5L12.9289 13.1569C12.5384 13.5474 12.5384 14.1805 12.9289 14.5711C13.3195 14.9616 13.9526 14.9616 14.3431 14.5711L20.7071 8.20711ZM0 8.5H20V6.5H0V8.5Z"
+                    fill="#7875FE"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="main-product-info">
+            <img src="img/card/more.png" alt="" />
+            <span class="product-menu-text-name">Другие изделия </span>
+            <span class="product-menu-text-sum">Тираж: от 100 штук</span>
+            <p class="product-menu-text-info">
+              Нестандартные упаковки, кейсы и другие изделия различных размеров
+              и конфигураций. Изготовим в кратчайшие сроки.
+            </p>
+            <div class="main-product-btn">
+              <a class="more-nifo-btn" href=""
+                >Подробнее
+                <svg
+                  width="21"
+                  height="15"
+                  viewBox="0 0 21 15"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M20.7071 8.20711C21.0976 7.81658 21.0976 7.18342 20.7071 6.79289L14.3431 0.428932C13.9526 0.0384078 13.3195 0.0384078 12.9289 0.428932C12.5384 0.819457 12.5384 1.45262 12.9289 1.84315L18.5858 7.5L12.9289 13.1569C12.5384 13.5474 12.5384 14.1805 12.9289 14.5711C13.3195 14.9616 13.9526 14.9616 14.3431 14.5711L20.7071 8.20711ZM0 8.5H20V6.5H0V8.5Z"
+                    fill="#7875FE"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="main-brend">
+        <div class="main-brend-box">
+          <div class="main-brend-info">
+            <img class="img-brend" src="img/brend/hahnemuehle.svg" alt="" />
+          </div>
+          <div class="main-brend-info">
+            <img class="img-brend" src="img/brend/canson.svg" alt="" />
+          </div>
+          <div class="main-brend-info">
+            <img class="img-brend" src="img/brend/royal.svg" alt="" />
+          </div>
+          <div class="main-brend-info">
+            <img class="img-brend" src="img/brend/fabrianp.svg" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="main-sketch">
+        <div class="main-sketch-box">
+          <div class="main-sketch-info">
+            <div class="main-sketch-text">
+              <h3 class="text-main-style-h">Simple скетчбук</h3>
+              <p class="text-main-style-p">
+                80 листов, твердая обложка, бумага Fabriano 200 г/м2. Подойдет и
+                для графики и для акварели. Для самых смелых творческих
+                замыслов!
+              </p>
+            </div>
+
+            <button class="button-main">Купить</button>
+          </div>
+          <img class="img-sketch" src="img/sketch.png" alt="" />
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div class="footer-box">
+        <div class="footer-container">
+          <div class="footer-logo">
+            <img src="img/logo-footer.svg" alt="" />
+          </div>
+
+          <div class="footer-img">
+            <img src="img/footer/fase.svg" alt="" />
+            <img src="img/footer/tw.svg" alt="" />
+            <img src="img/footer/inst.svg" alt="" />
+            <img src="img/footer/yout.svg" alt="" />
+          </div>
+        </div>
+      </div>
+      <div class="footer-info">
+        <img src="img/simple-footer.svg" alt="" />
+      </div>
+    </footer>
+
+    <script src="index.js"></script>
+  </body>
+</html>
